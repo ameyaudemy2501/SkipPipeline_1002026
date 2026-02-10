@@ -1,0 +1,22 @@
+# Package XML (auto-generated)
+package.xml
+
+# Managed Package Components (replace packagePrefix with actual prefix)
+classes/packagePrefix__*
+triggers/packagePrefix__*
+pages/packagePrefix__*
+objects/packagePrefix__*
+
+# Salesforce Specific
+*.dup
+*.profile
+
+# Exclude specific metadata types
+SiteDotCom
+ContentAsset
+
+# IDE files
+.sfdx/
+.vscode/
+.idea/
+*.log
